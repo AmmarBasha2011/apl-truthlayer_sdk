@@ -1,0 +1,20 @@
+{
+  "name": "truthlayer_sdk",
+  "package": "truthlayer-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة truthlayer_sdk — مكتبة truthlayer للغة APL للغة APL",
+  "description": "مكتبة truthlayer للغة APL. كلمات عربية للغة APL تلف حزمة truthlayer.",
+  "entry": "truthlayer_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "truthlayer-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "truthlayer_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-truthlayer_sdk"
+}
